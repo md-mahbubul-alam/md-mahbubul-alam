@@ -4,7 +4,7 @@
 
 I develop AI-driven cybersecurity tools that detect threats and protect U.S. critical infrastructure, with a focus on communications and cloud networks.
 
-[ORCID](https://orcid.org/0009-0008-8549-7496) · [LinkedIn](https://www.linkedin.com/in/immahbub/) · <mahbubb@icloud.com>
+[ORCID](https://orcid.org/0009-0008-8549-7496) · [Google Scholar](https://scholar.google.com/citations?user=QHvTIF4AAAAJ) · [LinkedIn](https://www.linkedin.com/in/immahbub/) · <mahbubb@icloud.com>
 
 ### Research
 
@@ -21,15 +21,15 @@ I develop AI-driven cybersecurity tools that detect threats and protect U.S. cri
 
 ### Selected publications
 
-| Paper | Venue | Year |
-| --- | --- | --- |
-| [AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure](https://doi.org/10.32996/fcsai.2026.5.12.7) | Frontiers in Computer Science and Artificial Intelligence | 2026 |
-| [Hybrid Cybersecurity: AI Models for Predicting Threats Across Multi-Cloud for U.S. Business Environment](https://doi.org/10.32996/fcsai.2026.5.9.3) | Frontiers in Computer Science and Artificial Intelligence | 2026 |
-| [Business Analytics for Cyber Fraud Resilience Using Explainable AI to Detect Adaptive Synthetic Identities in Digital Account Opening](https://doi.org/10.17762/jidmis.v3.3714) | Journal of Intelligent Decision Making and Information Science | 2026 |
-| [Cyber Resilience: From Payday to Prevention: A Proactive Framework to Counter the Projected $275 Billion Ransomware Economy by 2031](https://doi.org/10.32996/jcsts.2025.7.9.93) | Journal of Computer Science and Technology Studies | 2025 |
-| [The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses](https://doi.org/10.32996/jcsts.2024.6.4.19) | Journal of Computer Science and Technology Studies | 2024 |
+| Paper | Venue | Year | Citations |
+| --- | --- | --- | --- |
+| [AI-Driven Cybersecurity Threat Detection and Risk Mitigation for Protecting U.S. Digital Infrastructure](https://doi.org/10.32996/fcsai.2026.5.12.7) | Frontiers in Computer Science and Artificial Intelligence | 2026 | 6 |
+| [Hybrid Cybersecurity: AI Models for Predicting Threats Across Multi-Cloud for U.S. Business Environment](https://doi.org/10.32996/fcsai.2026.5.9.3) | Frontiers in Computer Science and Artificial Intelligence | 2026 | 13 |
+| [Business Analytics for Cyber Fraud Resilience Using Explainable AI to Detect Adaptive Synthetic Identities in Digital Account Opening](https://doi.org/10.17762/jidmis.v3.3714) | Journal of Intelligent Decision Making and Information Science | 2026 | 12 |
+| [Cyber Resilience: From Payday to Prevention: A Proactive Framework to Counter the Projected $275 Billion Ransomware Economy by 2031](https://doi.org/10.32996/jcsts.2025.7.9.93) | Journal of Computer Science and Technology Studies | 2025 | — |
+| [The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses](https://doi.org/10.32996/jcsts.2024.6.4.19) | Journal of Computer Science and Technology Studies | 2024 | 0 |
 
-Five peer-reviewed journal papers. IEEE AISS 2026 (#40233) and IEEE ICNGN 2026 (#297) accepted; ICNGN presented December 2026. Not yet in IEEE Xplore.
+Five peer-reviewed journal papers, 31 citations, h-index 3 (Google Scholar, December 2026). IEEE AISS 2026 (#40233) and IEEE ICNGN 2026 (#297) accepted; ICNGN presented December 2026. Not yet in IEEE Xplore.
 
 ### Experience
 
