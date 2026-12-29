@@ -27,9 +27,9 @@ I develop AI-driven cybersecurity tools that detect threats and protect U.S. cri
 | [Hybrid Cybersecurity: AI Models for Predicting Threats Across Multi-Cloud for U.S. Business Environment](https://doi.org/10.32996/fcsai.2026.5.9.3) | Frontiers in Computer Science and Artificial Intelligence | 2026 | 14 |
 | [Business Analytics for Cyber Fraud Resilience Using Explainable AI to Detect Adaptive Synthetic Identities in Digital Account Opening](https://doi.org/10.17762/jidmis.v3.3714) | Journal of Intelligent Decision Making and Information Science | 2026 | 12 |
 | [Cyber Resilience: From Payday to Prevention: A Proactive Framework to Counter the Projected $275 Billion Ransomware Economy by 2031](https://doi.org/10.32996/jcsts.2025.7.9.93) | Journal of Computer Science and Technology Studies | 2025 | — |
-| [The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses](https://doi.org/10.32996/jcsts.2024.6.4.19) | Journal of Computer Science and Technology Studies | 2024 | 2 |
+| [The $12.5 Billion Lesson: Inside the Fraud Economy That Drives Record Cybercrime Losses](https://doi.org/10.32996/jcsts.2024.6.4.19) | Journal of Computer Science and Technology Studies | 2024 | 6 |
 
-Five peer-reviewed journal papers and two IEEE conference papers, 36 citations, h-index 3 (Google Scholar, December 2026). IEEE AISS 2026 (#40233) and IEEE ICNGN 2026 (#297) accepted; ICNGN presented December 2026. Not yet in IEEE Xplore.
+Five peer-reviewed journal papers and two IEEE conference papers, 40 citations, h-index 4 (Google Scholar, December 2026). IEEE AISS 2026 (#40233) and IEEE ICNGN 2026 (#297) accepted; ICNGN presented December 2026. Not yet in IEEE Xplore.
 
 ### Experience
 
